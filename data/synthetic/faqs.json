@@ -1,0 +1,212 @@
+[
+ {
+  "category": "hours",
+  "question_en": "What are the hospital's opening hours?",
+  "question_th": "โรงพยาบาลเปิดกี่โมง",
+  "answer_en": "Outpatient clinics are open Monday to Saturday, 08:00 to 17:00. The emergency department is open 24 hours a day, every day.",
+  "answer_th": "คลินิกผู้ป่วยนอกเปิดวันจันทร์ถึงวันเสาร์ เวลา 08:00 ถึง 17:00 น. ส่วนแผนกฉุกเฉินเปิด 24 ชั่วโมงทุกวัน"
+ },
+ {
+  "category": "hours",
+  "question_en": "Are clinics open on Sunday or public holidays?",
+  "question_th": "คลินิกเปิดวันอาทิตย์หรือวันหยุดนักขัตฤกษ์ไหม",
+  "answer_en": "Outpatient clinics are closed on Sundays and Thai public holidays. The emergency department stays open.",
+  "answer_th": "คลินิกผู้ป่วยนอกปิดวันอาทิตย์และวันหยุดนักขัตฤกษ์ แต่แผนกฉุกเฉินยังเปิดให้บริการ"
+ },
+ {
+  "category": "hours",
+  "question_en": "What time does registration open?",
+  "question_th": "จุดลงทะเบียนเปิดกี่โมง",
+  "answer_en": "The registration counter opens at 07:30 and closes at 16:30, Monday to Saturday.",
+  "answer_th": "จุดลงทะเบียนเปิด 07:30 น. และปิด 16:30 น. วันจันทร์ถึงวันเสาร์"
+ },
+ {
+  "category": "hours",
+  "question_en": "What are the visiting hours?",
+  "question_th": "เวลาเยี่ยมผู้ป่วยคือกี่โมง",
+  "answer_en": "Ward visiting hours are 10:00 to 20:00 every day.",
+  "answer_th": "เวลาเยี่ยมผู้ป่วยในหอผู้ป่วยคือ 10:00 ถึง 20:00 น. ทุกวัน"
+ },
+ {
+  "category": "location",
+  "question_en": "Where is the hospital?",
+  "question_th": "โรงพยาบาลอยู่ที่ไหน",
+  "answer_en": "Medora General Hospital is a fictional hospital for this prototype, at 99 Example Road, Bangkok.",
+  "answer_th": "โรงพยาบาลเมดอร่า เจเนอรัลเป็นโรงพยาบาลสมมติสำหรับต้นแบบนี้ ตั้งอยู่ที่ 99 ถนนตัวอย่าง กรุงเทพมหานคร"
+ },
+ {
+  "category": "location",
+  "question_en": "How can I find the dermatology department?",
+  "question_th": "แผนกผิวหนังอยู่ที่ไหน",
+  "answer_en": "The Dermatology department is in Building B, Floor 2. From the main entrance, follow the green line to Building B and take the lift.",
+  "answer_th": "แผนกผิวหนังอยู่ที่อาคาร B ชั้น 2 จากทางเข้าหลัก เดินตามเส้นสีเขียวไปยังอาคาร B แล้วขึ้นลิฟต์"
+ },
+ {
+  "category": "location",
+  "question_en": "Where is the cardiology department?",
+  "question_th": "แผนกโรคหัวใจอยู่ที่ไหน",
+  "answer_en": "The Cardiology department is in Building A, Floor 3.",
+  "answer_th": "แผนกโรคหัวใจอยู่ที่อาคาร A ชั้น 3"
+ },
+ {
+  "category": "location",
+  "question_en": "Where is the pediatrics department?",
+  "question_th": "แผนกเด็กอยู่ที่ไหน",
+  "answer_en": "The Pediatrics department is in Building C, Floor 1.",
+  "answer_th": "แผนกกุมารเวชกรรมอยู่ที่อาคาร C ชั้น 1"
+ },
+ {
+  "category": "location",
+  "question_en": "Where can I park my car?",
+  "question_th": "จอดรถได้ที่ไหน",
+  "answer_en": "Visitor parking is in the car park behind Building A. The first two hours are free with a stamped ticket.",
+  "answer_th": "ที่จอดรถผู้มาติดต่ออยู่ด้านหลังอาคาร A จอดฟรี 2 ชั่วโมงแรกเมื่อประทับตราบัตรจอดรถ"
+ },
+ {
+  "category": "location",
+  "question_en": "How do I get to the hospital by public transport?",
+  "question_th": "เดินทางมาโรงพยาบาลด้วยรถสาธารณะอย่างไร",
+  "answer_en": "A free hospital shuttle runs every 20 minutes from Example Station, 07:00 to 18:00.",
+  "answer_th": "มีรถรับส่งฟรีจากสถานีตัวอย่างทุก 20 นาที เวลา 07:00 ถึง 18:00 น."
+ },
+ {
+  "category": "registration",
+  "question_en": "How do I register as a new patient?",
+  "question_th": "ผู้ป่วยใหม่ลงทะเบียนอย่างไร",
+  "answer_en": "Create an account, then complete registration by chatting with Medora or using the web form. You receive a patient ID once you confirm your details.",
+  "answer_th": "สร้างบัญชี แล้วลงทะเบียนผ่านการสนทนากับเมดอร่าหรือแบบฟอร์มบนเว็บ คุณจะได้รับรหัสผู้ป่วยเมื่อยืนยันข้อมูล"
+ },
+ {
+  "category": "registration",
+  "question_en": "What documents should I bring on my first visit?",
+  "question_th": "ต้องเตรียมเอกสารอะไรมาในการมาครั้งแรก",
+  "answer_en": "Please bring a photo ID, such as a national ID card or passport, and any referral letter or earlier test results you have.",
+  "answer_th": "กรุณานำบัตรประจำตัวที่มีรูปถ่าย เช่น บัตรประชาชนหรือหนังสือเดินทาง และใบส่งตัวหรือผลตรวจเดิมถ้ามี"
+ },
+ {
+  "category": "registration",
+  "question_en": "Can someone register on my behalf?",
+  "question_th": "ให้คนอื่นลงทะเบียนแทนได้ไหม",
+  "answer_en": "A parent or guardian may register a child, and registration staff can help at the counter.",
+  "answer_th": "ผู้ปกครองลงทะเบียนให้เด็กได้ และเจ้าหน้าที่ที่จุดลงทะเบียนช่วยดำเนินการได้"
+ },
+ {
+  "category": "registration",
+  "question_en": "How early should I arrive?",
+  "question_th": "ควรมาถึงก่อนเวลานัดกี่นาที",
+  "answer_en": "Please arrive 30 minutes before your appointment for check-in. First visits may take a little longer.",
+  "answer_th": "กรุณามาถึงก่อนเวลานัด 30 นาทีเพื่อเช็กอิน การมาครั้งแรกอาจใช้เวลานานขึ้นเล็กน้อย"
+ },
+ {
+  "category": "registration",
+  "question_en": "How do I update my phone number or email?",
+  "question_th": "เปลี่ยนเบอร์โทรหรืออีเมลได้อย่างไร",
+  "answer_en": "Open your profile in the patient portal and edit your details, or ask the registration staff.",
+  "answer_th": "เปิดโปรไฟล์ในพอร์ทัลผู้ป่วยแล้วแก้ไขข้อมูล หรือแจ้งเจ้าหน้าที่ลงทะเบียน"
+ },
+ {
+  "category": "appointments",
+  "question_en": "How do I book an appointment?",
+  "question_th": "จองนัดหมายอย่างไร",
+  "answer_en": "Ask Medora in the chat, or use the Appointments page to choose a doctor and time. Bookings are final once you confirm the summary.",
+  "answer_th": "สอบถามเมดอร่าในแชต หรือใช้หน้านัดหมายเพื่อเลือกแพทย์และเวลา การจองจะสมบูรณ์เมื่อคุณยืนยันสรุปข้อมูล"
+ },
+ {
+  "category": "appointments",
+  "question_en": "How far ahead can I book?",
+  "question_th": "จองล่วงหน้าได้กี่วัน",
+  "answer_en": "You can book up to 60 days ahead.",
+  "answer_th": "จองล่วงหน้าได้ไม่เกิน 60 วัน"
+ },
+ {
+  "category": "appointments",
+  "question_en": "Can I cancel my appointment?",
+  "question_th": "ยกเลิกนัดหมายได้ไหม",
+  "answer_en": "Yes. You can cancel in the patient portal or in chat up to 2 hours before the appointment. After that, please call the hospital.",
+  "answer_th": "ได้ คุณยกเลิกผ่านพอร์ทัลผู้ป่วยหรือแชตได้จนถึง 2 ชั่วโมงก่อนเวลานัด หลังจากนั้นกรุณาโทรหาโรงพยาบาล"
+ },
+ {
+  "category": "appointments",
+  "question_en": "Can I reschedule my appointment?",
+  "question_th": "เลื่อนนัดได้ไหม",
+  "answer_en": "Yes. You can move an appointment to another open time up to 2 hours before it starts.",
+  "answer_th": "ได้ คุณเลื่อนนัดไปยังเวลาอื่นที่ว่างได้จนถึง 2 ชั่วโมงก่อนเวลานัด"
+ },
+ {
+  "category": "appointments",
+  "question_en": "What happens if I miss my appointment?",
+  "question_th": "ถ้าพลาดนัดจะเกิดอะไรขึ้น",
+  "answer_en": "Your appointment is marked as no-show. You can book a new time at any point.",
+  "answer_th": "การนัดหมายจะถูกบันทึกว่าไม่มาตามนัด คุณจองเวลาใหม่ได้ตลอด"
+ },
+ {
+  "category": "appointments",
+  "question_en": "How many appointments can I hold at once?",
+  "question_th": "มีนัดหมายพร้อมกันได้กี่รายการ",
+  "answer_en": "You can hold up to 5 upcoming appointments at a time.",
+  "answer_th": "มีนัดหมายล่วงหน้าได้สูงสุด 5 รายการ"
+ },
+ {
+  "category": "appointments",
+  "question_en": "How long is an appointment?",
+  "question_th": "การนัดหมายใช้เวลานานเท่าไร",
+  "answer_en": "Standard appointments are 30 minutes.",
+  "answer_th": "การนัดหมายปกติใช้เวลา 30 นาที"
+ },
+ {
+  "category": "services",
+  "question_en": "What departments does the hospital have?",
+  "question_th": "โรงพยาบาลมีแผนกอะไรบ้าง",
+  "answer_en": "The hospital has five departments: Cardiology, Dermatology, Orthopedics, Pediatrics and Internal Medicine.",
+  "answer_th": "โรงพยาบาลมี 5 แผนก ได้แก่ แผนกโรคหัวใจ แผนกผิวหนัง แผนกกระดูกและข้อ แผนกกุมารเวชกรรม และแผนกอายุรกรรม"
+ },
+ {
+  "category": "services",
+  "question_en": "Do you offer annual health checks?",
+  "question_th": "มีตรวจสุขภาพประจำปีไหม",
+  "answer_en": "Yes. Annual health checks are offered through the Internal Medicine department.",
+  "answer_th": "มี ตรวจสุขภาพประจำปีให้บริการที่แผนกอายุรกรรม"
+ },
+ {
+  "category": "services",
+  "question_en": "Do you offer child vaccinations?",
+  "question_th": "มีฉีดวัคซีนเด็กไหม",
+  "answer_en": "Yes. The Pediatrics department offers child vaccinations by appointment.",
+  "answer_th": "มี แผนกกุมารเวชกรรมให้บริการฉีดวัคซีนเด็กตามนัดหมาย"
+ },
+ {
+  "category": "services",
+  "question_en": "Do you have Thai and English support?",
+  "question_th": "มีบริการภาษาไทยและภาษาอังกฤษไหม",
+  "answer_en": "Yes. Medora and the registration counter support both Thai and English.",
+  "answer_th": "มี เมดอร่าและจุดลงทะเบียนให้บริการทั้งภาษาไทยและภาษาอังกฤษ"
+ },
+ {
+  "category": "services",
+  "question_en": "Is there a pharmacy in the hospital?",
+  "question_th": "ในโรงพยาบาลมีร้านยาไหม",
+  "answer_en": "The hospital pharmacy is on Floor 1 of Building A and is open 08:00 to 20:00 every day.",
+  "answer_th": "ห้องยาอยู่ที่อาคาร A ชั้น 1 เปิด 08:00 ถึง 20:00 น. ทุกวัน"
+ },
+ {
+  "category": "privacy",
+  "question_en": "How is my personal data used?",
+  "question_th": "ข้อมูลส่วนบุคคลของฉันถูกใช้อย่างไร",
+  "answer_en": "Your details are used only for registration and appointments, in line with Thailand's PDPA. Chat text is sent to the AI provider to generate replies, and chat history is deleted after 24 hours.",
+  "answer_th": "ข้อมูลของคุณใช้เพื่อการลงทะเบียนและการนัดหมายเท่านั้น ตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล ข้อความแชตจะถูกส่งไปยังผู้ให้บริการ AI เพื่อสร้างคำตอบ และประวัติแชตจะถูกลบหลัง 24 ชั่วโมง"
+ },
+ {
+  "category": "privacy",
+  "question_en": "Can Medora give me medical advice?",
+  "question_th": "เมดอร่าให้คำแนะนำทางการแพทย์ได้ไหม",
+  "answer_en": "No. Medora helps with registration and appointments only. It cannot diagnose or recommend treatment. Please speak with a doctor.",
+  "answer_th": "ไม่ได้ เมดอร่าช่วยเรื่องการลงทะเบียนและการนัดหมายเท่านั้น ไม่สามารถวินิจฉัยหรือแนะนำการรักษาได้ กรุณาปรึกษาแพทย์"
+ },
+ {
+  "category": "contact",
+  "question_en": "How do I contact the hospital?",
+  "question_th": "ติดต่อโรงพยาบาลได้อย่างไร",
+  "answer_en": "Call the fictional switchboard on 02-555-0100, open 07:30 to 17:30, Monday to Saturday. In an emergency, call 1669.",
+  "answer_th": "โทรศูนย์บริการ (สมมติ) 02-555-0100 เวลา 07:30 ถึง 17:30 น. วันจันทร์ถึงวันเสาร์ กรณีฉุกเฉินโทร 1669"
+ }
+]
