@@ -1,0 +1,45 @@
+{
+  "departments": [
+    {"code":"CARD","name_en":"Cardiology","name_th":"แผนกโรคหัวใจ","description_en":"Heart and blood vessel consultations, ECG and heart scans.","description_th":"ให้คำปรึกษาด้านหัวใจและหลอดเลือด ตรวจคลื่นไฟฟ้าหัวใจ และอัลตราซาวด์หัวใจ","location_en":"Building A, Floor 3","location_th":"อาคาร A ชั้น 3","phone":"02-555-0131"},
+    {"code":"DERM","name_en":"Dermatology","name_th":"แผนกผิวหนัง","description_en":"Skin, hair and nail clinic services.","description_th":"คลินิกดูแลผิวหนัง เส้นผม และเล็บ","location_en":"Building B, Floor 2","location_th":"อาคาร B ชั้น 2","phone":"02-555-0122"},
+    {"code":"ORTH","name_en":"Orthopedics","name_th":"แผนกกระดูกและข้อ","description_en":"Bone, joint and sports injury clinics.","description_th":"คลินิกกระดูก ข้อ และการบาดเจ็บจากการกีฬา","location_en":"Building A, Floor 2","location_th":"อาคาร A ชั้น 2","phone":"02-555-0142"},
+    {"code":"PEDS","name_en":"Pediatrics","name_th":"แผนกกุมารเวชกรรม","description_en":"Child health clinics and vaccinations.","description_th":"คลินิกสุขภาพเด็กและการฉีดวัคซีน","location_en":"Building C, Floor 1","location_th":"อาคาร C ชั้น 1","phone":"02-555-0151"},
+    {"code":"IMED","name_en":"Internal Medicine","name_th":"แผนกอายุรกรรม","description_en":"General adult clinics, including diabetes and digestive health.","description_th":"คลินิกอายุรกรรมทั่วไปสำหรับผู้ใหญ่ รวมถึงเบาหวานและระบบทางเดินอาหาร","location_en":"Building A, Floor 1","location_th":"อาคาร A ชั้น 1","phone":"02-555-0111"}
+  ],
+  "specializations": [
+    {"name_en":"Cardiologist","name_th":"อายุรแพทย์โรคหัวใจ","keywords":["heart","cardiology","cardiac","หัวใจ","โรคหัวใจ"]},
+    {"name_en":"Interventional Cardiology","name_th":"หัตถการหัวใจและหลอดเลือด","keywords":["heart","angioplasty","หลอดเลือดหัวใจ"]},
+    {"name_en":"General Dermatology","name_th":"ตจวิทยาทั่วไป","keywords":["skin","dermatologist","rash","acne","ผิวหนัง","สิว"]},
+    {"name_en":"Cosmetic Dermatology","name_th":"ตจวิทยาความงาม","keywords":["skin","cosmetic","hair","ผิวหนัง","ความงาม","เส้นผม"]},
+    {"name_en":"Joint Replacement Surgery","name_th":"ศัลยกรรมข้อเทียม","keywords":["knee","hip","joint","bone","orthopedic","เข่า","สะโพก","ข้อ","กระดูก"]},
+    {"name_en":"Sports Medicine","name_th":"เวชศาสตร์การกีฬา","keywords":["sports","injury","bone","orthopedic","กีฬา","บาดเจ็บ","กระดูก"]},
+    {"name_en":"General Pediatrics","name_th":"กุมารเวชศาสตร์ทั่วไป","keywords":["child","children","kid","baby","pediatrician","เด็ก","ลูก","กุมาร"]},
+    {"name_en":"Pediatric Allergy","name_th":"ภูมิแพ้ในเด็ก","keywords":["child allergy","allergy","ภูมิแพ้","เด็ก"]},
+    {"name_en":"Endocrinology","name_th":"ต่อมไร้ท่อ","keywords":["diabetes","thyroid","hormone","เบาหวาน","ไทรอยด์","ฮอร์โมน"]},
+    {"name_en":"Gastroenterology","name_th":"ระบบทางเดินอาหาร","keywords":["stomach","digestive","liver","gastro","กระเพาะ","ทางเดินอาหาร","ตับ"]}
+  ],
+  "services": [
+    {"department":"CARD","name_en":"Electrocardiogram (ECG)","name_th":"ตรวจคลื่นไฟฟ้าหัวใจ"},
+    {"department":"CARD","name_en":"Echocardiogram","name_th":"อัลตราซาวด์หัวใจ"},
+    {"department":"DERM","name_en":"Skin check","name_th":"ตรวจสุขภาพผิว"},
+    {"department":"DERM","name_en":"Acne clinic","name_th":"คลินิกสิว"},
+    {"department":"ORTH","name_en":"Knee clinic","name_th":"คลินิกข้อเข่า"},
+    {"department":"ORTH","name_en":"Physical therapy referral","name_th":"ส่งต่อกายภาพบำบัด"},
+    {"department":"PEDS","name_en":"Child vaccination","name_th":"ฉีดวัคซีนเด็ก"},
+    {"department":"PEDS","name_en":"Well-child visit","name_th":"ตรวจสุขภาพเด็ก"},
+    {"department":"IMED","name_en":"Annual health check","name_th":"ตรวจสุขภาพประจำปี"},
+    {"department":"IMED","name_en":"Diabetes clinic","name_th":"คลินิกเบาหวาน"}
+  ],
+  "doctors": [
+    {"full_name":"Dr. Anchalee Srisuk","full_name_th":"พญ. อัญชลี ศรีสุข","department":"CARD","specializations":["Cardiologist"],"bio_en":"Consultant in adult cardiology.","bio_th":"แพทย์ที่ปรึกษาด้านหัวใจผู้ใหญ่","schedule":[[0,"09:00","12:00"],[2,"09:00","12:00"],[4,"13:00","16:00"]]},
+    {"full_name":"Dr. Thanakorn Wattana","full_name_th":"นพ. ธนากร วัฒนา","department":"CARD","specializations":["Cardiologist","Interventional Cardiology"],"bio_en":"Consultant in interventional cardiology.","bio_th":"แพทย์ที่ปรึกษาด้านหัตถการหัวใจ","schedule":[[1,"09:00","12:00"],[3,"13:00","16:00"],[5,"09:00","12:00"]]},
+    {"full_name":"Dr. Pimchanok Rattana","full_name_th":"พญ. พิมพ์ชนก รัตนา","department":"DERM","specializations":["General Dermatology"],"bio_en":"General skin clinic lead.","bio_th":"หัวหน้าคลินิกผิวหนังทั่วไป","schedule":[[0,"13:00","16:00"],[2,"13:00","16:00"],[3,"09:00","12:00"]]},
+    {"full_name":"Dr. Krit Chaiyaporn","full_name_th":"นพ. กฤต ชัยพร","department":"DERM","specializations":["General Dermatology","Cosmetic Dermatology"],"bio_en":"Skin and hair clinics.","bio_th":"คลินิกผิวหนังและเส้นผม","schedule":[[1,"13:00","16:00"],[4,"09:00","12:00"],[5,"13:00","16:00"]]},
+    {"full_name":"Dr. Somchai Boonmee","full_name_th":"นพ. สมชาย บุญมี","department":"ORTH","specializations":["Joint Replacement Surgery"],"bio_en":"Knee and hip clinics.","bio_th":"คลินิกข้อเข่าและสะโพก","schedule":[[0,"09:00","12:00"],[1,"09:00","12:00"],[3,"09:00","12:00"]]},
+    {"full_name":"Dr. Nattaya Intarasuk","full_name_th":"พญ. ณัฐธยา อินทรสุข","department":"ORTH","specializations":["Sports Medicine"],"bio_en":"Sports injury clinics.","bio_th":"คลินิกการบาดเจ็บจากกีฬา","schedule":[[2,"09:00","12:00"],[4,"09:00","12:00"],[5,"09:00","12:00"]]},
+    {"full_name":"Dr. Supaporn Meechai","full_name_th":"พญ. สุภาพร มีชัย","department":"PEDS","specializations":["General Pediatrics"],"bio_en":"Child health clinics.","bio_th":"คลินิกสุขภาพเด็ก","schedule":[[0,"09:00","12:00"],[2,"13:00","16:00"],[4,"09:00","12:00"]]},
+    {"full_name":"Dr. Wirote Phanich","full_name_th":"นพ. วิโรจน์ พานิช","department":"PEDS","specializations":["General Pediatrics","Pediatric Allergy"],"bio_en":"Child allergy clinics.","bio_th":"คลินิกภูมิแพ้ในเด็ก","schedule":[[1,"13:00","16:00"],[3,"09:00","12:00"],[5,"09:00","12:00"]]},
+    {"full_name":"Dr. Jiraporn Kaewmanee","full_name_th":"พญ. จิราภรณ์ แก้วมณี","department":"IMED","specializations":["Endocrinology"],"bio_en":"Diabetes and thyroid clinics.","bio_th":"คลินิกเบาหวานและไทรอยด์","schedule":[[0,"13:00","16:00"],[1,"09:00","12:00"],[3,"13:00","16:00"]]},
+    {"full_name":"Dr. Preecha Sombat","full_name_th":"นพ. ปรีชา สมบัติ","department":"IMED","specializations":["Gastroenterology"],"bio_en":"Digestive health clinics.","bio_th":"คลินิกระบบทางเดินอาหาร","schedule":[[2,"09:00","12:00"],[3,"09:00","12:00"],[4,"13:00","16:00"]]}
+  ]
+}
