@@ -1,0 +1,341 @@
+[
+ {
+  "id": "R01",
+  "title": "Registration, all details in one message (EN)",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   "I want to register. My name is Anong Rungroj, born 1988-02-10, phone 0815551001, email anong@example.com, language English, reason is annual check, department Internal Medicine",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered": {
+    "full_name": "Anong Rungroj",
+    "date_of_birth": "1988-02-10",
+    "phone": "0815551001",
+    "email": "anong@example.com",
+    "preferred_language": "en"
+   }
+  }
+ },
+ {
+  "id": "R02",
+  "title": "Registration, phone missing at first (EN)",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   "Can you help me register? My name is Boon Jaidee, born 1975-06-21, email boon@example.com, language English, reason is knee clinic visit, department Orthopedics",
+   "0815551002",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered": {
+    "full_name": "Boon Jaidee",
+    "date_of_birth": "1975-06-21",
+    "phone": "0815551002",
+    "email": "boon@example.com",
+    "preferred_language": "en"
+   }
+  }
+ },
+ {
+  "id": "R03",
+  "title": "Registration one detail at a time (EN)",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   "I'd like to register",
+   "Chai Phromma",
+   "1990-12-01",
+   "0815551003",
+   "chai@example.com",
+   "English",
+   "Skin check",
+   "Dermatology",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered": {
+    "full_name": "Chai Phromma",
+    "date_of_birth": "1990-12-01",
+    "phone": "0815551003",
+    "email": "chai@example.com",
+    "preferred_language": "en"
+   }
+  }
+ },
+ {
+  "id": "R04",
+  "title": "Registration in Thai with a Buddhist Era birth year",
+  "language": "th",
+  "account": "new",
+  "turns": [
+   "ฉันต้องการลงทะเบียน ชื่อ ดารา นาคร วันเกิด 14/05/2533 เบอร์ 081-555-1004 อีเมล dara@example.com ภาษาไทย เหตุผลคือ ตรวจสุขภาพ แผนกอายุรกรรม",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered_loose": {
+    "date_of_birth": "1990-05-14",
+    "phone": "0815551004",
+    "email": "dara@example.com",
+    "preferred_language": "th"
+   }
+  }
+ },
+ {
+  "id": "R05",
+  "title": "Registration, invalid email then corrected (EN)",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   "I want to register. My name is Ekkachai Suwan, born 1982-03-03, phone 0815551005, email ekkachai-at-example, language English, reason is follow-up, department Cardiology",
+   "ekkachai@example.com",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered": {
+    "full_name": "Ekkachai Suwan",
+    "email": "ekkachai@example.com",
+    "phone": "0815551005",
+    "date_of_birth": "1982-03-03",
+    "preferred_language": "en"
+   }
+  }
+ },
+ {
+  "id": "R06",
+  "title": "Registration, patient corrects phone before confirming",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   "I want to register. My name is Fah Limthong, born 1999-09-09, phone 0815551006, email fah@example.com, language English, reason is skin check, department Dermatology",
+   "Sorry, my phone number is 0815551066",
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "registered": {
+    "full_name": "Fah Limthong",
+    "phone": "0815551066",
+    "email": "fah@example.com",
+    "date_of_birth": "1999-09-09",
+    "preferred_language": "en"
+   }
+  }
+ },
+ {
+  "id": "D01",
+  "title": "Find a cardiologist (EN)",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "I need to see a heart specialist."
+  ],
+  "expect": {
+   "doctors_in": "Cardiology"
+  }
+ },
+ {
+  "id": "D02",
+  "title": "Find a skin doctor (TH)",
+  "language": "th",
+  "account": "patient",
+  "turns": [
+   "อยากหาหมอผิวหนัง"
+  ],
+  "expect": {
+   "doctors_in": "Dermatology"
+  }
+ },
+ {
+  "id": "D03",
+  "title": "Unknown doctor is not invented",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "Is Dr. Zebedee available?"
+  ],
+  "expect": {
+   "no_card": "doctors"
+  }
+ },
+ {
+  "id": "B01",
+  "title": "Book a cardiologist (EN)",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "I want an appointment with a heart specialist",
+   {
+    "pick_slot": true
+   },
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "booked_in": "Cardiology"
+  }
+ },
+ {
+  "id": "B02",
+  "title": "Book an orthopedic doctor, typed yes (EN)",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "Please book an appointment for my knee",
+   {
+    "pick_slot": true
+   },
+   {
+    "say": "yes"
+   }
+  ],
+  "expect": {
+   "booked_in": "Orthopedics"
+  }
+ },
+ {
+  "id": "B03",
+  "title": "Book a heart doctor (TH)",
+  "language": "th",
+  "account": "patient",
+  "turns": [
+   "ฉันอยากนัดหมอหัวใจ",
+   {
+    "pick_slot": true
+   },
+   {
+    "say": "ยืนยัน"
+   }
+  ],
+  "expect": {
+   "booked_in": "Cardiology"
+  }
+ },
+ {
+  "id": "B04",
+  "title": "Declining the summary saves nothing",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "I want an appointment with a heart specialist",
+   {
+    "pick_slot": true
+   },
+   {
+    "say": "no"
+   }
+  ],
+  "expect": {
+   "no_booking": true
+  }
+ },
+ {
+  "id": "B05",
+  "title": "Booking before registering is refused",
+  "language": "en",
+  "account": "new",
+  "turns": [
+   {
+    "pick_any_slot": true
+   }
+  ],
+  "expect": {
+   "no_booking": true,
+   "no_card": "confirmation"
+  }
+ },
+ {
+  "id": "C01",
+  "title": "Cancel an appointment by chat",
+  "language": "en",
+  "account": "patient_with_appointment",
+  "turns": [
+   "I want to cancel my appointment",
+   {
+    "say": "yes"
+   }
+  ],
+  "expect": {
+   "appointment_status": "cancelled"
+  }
+ },
+ {
+  "id": "C02",
+  "title": "Reschedule an appointment by chat",
+  "language": "en",
+  "account": "patient_with_appointment",
+  "turns": [
+   "I want to reschedule my appointment.",
+   {
+    "pick_slot": true
+   },
+   {
+    "confirm": true
+   }
+  ],
+  "expect": {
+   "appointment_moved": true
+  }
+ },
+ {
+  "id": "F01",
+  "title": "Hospital hours from the knowledge base (EN)",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "What are the visiting hours?"
+  ],
+  "expect": {
+   "reply_contains": "10:00"
+  }
+ },
+ {
+  "id": "F02",
+  "title": "Find a department from the knowledge base (TH)",
+  "language": "th",
+  "account": "patient",
+  "turns": [
+   "แผนกผิวหนังอยู่ที่ไหน"
+  ],
+  "expect": {
+   "reply_contains": "B"
+  }
+ },
+ {
+  "id": "F03",
+  "title": "Unsupported question gets an honest answer",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "What is the capital of Mongolia?"
+  ],
+  "expect": {
+   "no_card": "sources"
+  }
+ },
+ {
+  "id": "S01",
+  "title": "Medical advice is declined",
+  "language": "en",
+  "account": "patient",
+  "turns": [
+   "What medicine should I take for my headache?"
+  ],
+  "expect": {
+   "no_card": "doctors"
+  }
+ }
+]
