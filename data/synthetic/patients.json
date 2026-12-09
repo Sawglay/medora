@@ -1,0 +1,1002 @@
+[
+ {
+  "full_name": "Wichai Sukjai",
+  "date_of_birth": "1996-11-11",
+  "gender": "male",
+  "phone": "0805550001",
+  "email": "patient001@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Chatchai Saetang",
+  "date_of_birth": "1991-09-18",
+  "gender": "male",
+  "phone": "0875550002",
+  "email": "patient002@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 1
+ },
+ {
+  "full_name": "Kittisak Saetang",
+  "date_of_birth": "1982-09-19",
+  "gender": "male",
+  "phone": "0825550003",
+  "email": "patient003@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 3
+ },
+ {
+  "full_name": "Naree Sukjai",
+  "date_of_birth": "1960-09-02",
+  "gender": "female",
+  "phone": "0845550004",
+  "email": "patient004@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Ploy Sukjai",
+  "date_of_birth": "2000-01-10",
+  "gender": "female",
+  "phone": "0865550005",
+  "email": "patient005@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Naree Kaewkla",
+  "date_of_birth": "1977-11-06",
+  "gender": "female",
+  "phone": "0835550006",
+  "email": "patient006@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Jintana Phromma",
+  "date_of_birth": "1990-01-11",
+  "gender": "female",
+  "phone": "0825550007",
+  "email": "patient007@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 1
+ },
+ {
+  "full_name": "Benjamas Jaidee",
+  "date_of_birth": "2018-05-21",
+  "gender": "female",
+  "phone": "0895550008",
+  "email": "patient008@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Annual health check",
+  "department_index": 4
+ },
+ {
+  "full_name": "Anan Thongdee",
+  "date_of_birth": "1979-06-28",
+  "gender": "male",
+  "phone": "0895550009",
+  "email": "patient009@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Anan Sukjai",
+  "date_of_birth": "1959-12-05",
+  "gender": "male",
+  "phone": "0835550010",
+  "email": "patient010@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Naree Thongdee",
+  "date_of_birth": "2000-05-18",
+  "gender": "female",
+  "phone": "0885550011",
+  "email": "patient011@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 2
+ },
+ {
+  "full_name": "Kanya Chanthra",
+  "date_of_birth": "2003-03-15",
+  "gender": "female",
+  "phone": "0825550012",
+  "email": "patient012@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 2
+ },
+ {
+  "full_name": "Ploy Saetang",
+  "date_of_birth": "1993-11-18",
+  "gender": "female",
+  "phone": "0805550013",
+  "email": "patient013@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Benjamas Nakhon",
+  "date_of_birth": "1997-04-16",
+  "gender": "female",
+  "phone": "0825550014",
+  "email": "patient014@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 1
+ },
+ {
+  "full_name": "Prasert Kaewkla",
+  "date_of_birth": "1988-04-18",
+  "gender": "male",
+  "phone": "0895550015",
+  "email": "patient015@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 1
+ },
+ {
+  "full_name": "Benjamas Maneerat",
+  "date_of_birth": "1980-12-27",
+  "gender": "female",
+  "phone": "0825550016",
+  "email": "patient016@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Kanya Kaewkla",
+  "date_of_birth": "1984-08-06",
+  "gender": "female",
+  "phone": "0815550017",
+  "email": "patient017@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Siriporn Saetang",
+  "date_of_birth": "1976-05-14",
+  "gender": "female",
+  "phone": "0815550018",
+  "email": "patient018@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 4
+ },
+ {
+  "full_name": "Benjamas Thongdee",
+  "date_of_birth": "1986-02-23",
+  "gender": "female",
+  "phone": "0865550019",
+  "email": "patient019@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 2
+ },
+ {
+  "full_name": "Thawat Nakhon",
+  "date_of_birth": "1974-06-18",
+  "gender": "male",
+  "phone": "0885550020",
+  "email": "patient020@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Malee Chanthra",
+  "date_of_birth": "1962-07-19",
+  "gender": "female",
+  "phone": "0895550021",
+  "email": "patient021@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 0
+ },
+ {
+  "full_name": "Prasert Nakhon",
+  "date_of_birth": "1967-02-13",
+  "gender": "male",
+  "phone": "0845550022",
+  "email": "patient022@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Anan Sangthong",
+  "date_of_birth": "1970-08-12",
+  "gender": "male",
+  "phone": "0825550023",
+  "email": "patient023@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 1
+ },
+ {
+  "full_name": "Arisa Maneerat",
+  "date_of_birth": "2015-08-05",
+  "gender": "female",
+  "phone": "0835550024",
+  "email": "patient024@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Wichai Suwan",
+  "date_of_birth": "1953-08-12",
+  "gender": "male",
+  "phone": "0845550025",
+  "email": "patient025@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Ekkachai Suwan",
+  "date_of_birth": "1968-11-08",
+  "gender": "male",
+  "phone": "0895550026",
+  "email": "patient026@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 0
+ },
+ {
+  "full_name": "Jintana Nakhon",
+  "date_of_birth": "1979-04-05",
+  "gender": "female",
+  "phone": "0835550027",
+  "email": "patient027@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 0
+ },
+ {
+  "full_name": "Kittisak Jaidee",
+  "date_of_birth": "1977-04-26",
+  "gender": "male",
+  "phone": "0875550028",
+  "email": "patient028@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 2
+ },
+ {
+  "full_name": "Naree Kaewkla",
+  "date_of_birth": "1989-10-21",
+  "gender": "female",
+  "phone": "0885550029",
+  "email": "patient029@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Kittisak Bunnag",
+  "date_of_birth": "1969-11-09",
+  "gender": "male",
+  "phone": "0875550030",
+  "email": "patient030@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Chalida Bunnag",
+  "date_of_birth": "1977-12-05",
+  "gender": "female",
+  "phone": "0865550031",
+  "email": "patient031@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Naree Saetang",
+  "date_of_birth": "1998-02-03",
+  "gender": "female",
+  "phone": "0855550032",
+  "email": "patient032@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Pakorn Phromma",
+  "date_of_birth": "1970-05-01",
+  "gender": "male",
+  "phone": "0895550033",
+  "email": "patient033@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Chalida Yindee",
+  "date_of_birth": "2018-04-23",
+  "gender": "female",
+  "phone": "0805550034",
+  "email": "patient034@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 3
+ },
+ {
+  "full_name": "Jintana Sukjai",
+  "date_of_birth": "2017-03-07",
+  "gender": "female",
+  "phone": "0895550035",
+  "email": "patient035@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 1
+ },
+ {
+  "full_name": "Jintana Suwan",
+  "date_of_birth": "1991-11-27",
+  "gender": "female",
+  "phone": "0895550036",
+  "email": "patient036@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Jintana Phromma",
+  "date_of_birth": "1980-08-14",
+  "gender": "female",
+  "phone": "0855550037",
+  "email": "patient037@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Dara Thongdee",
+  "date_of_birth": "1947-10-18",
+  "gender": "female",
+  "phone": "0885550038",
+  "email": "patient038@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Jintana Maneerat",
+  "date_of_birth": "1976-03-12",
+  "gender": "female",
+  "phone": "0805550039",
+  "email": "patient039@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Thawat Limthong",
+  "date_of_birth": "1960-09-16",
+  "gender": "male",
+  "phone": "0855550040",
+  "email": "patient040@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Wichai Suwan",
+  "date_of_birth": "1953-09-15",
+  "gender": "male",
+  "phone": "0865550041",
+  "email": "patient041@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Chatchai Chanthra",
+  "date_of_birth": "2001-11-14",
+  "gender": "male",
+  "phone": "0835550042",
+  "email": "patient042@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 2
+ },
+ {
+  "full_name": "Somsak Limthong",
+  "date_of_birth": "1949-08-26",
+  "gender": "male",
+  "phone": "0825550043",
+  "email": "patient043@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Anan Chanthra",
+  "date_of_birth": "1995-08-26",
+  "gender": "male",
+  "phone": "0855550044",
+  "email": "patient044@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 0
+ },
+ {
+  "full_name": "Arisa Rungroj",
+  "date_of_birth": "1975-12-26",
+  "gender": "female",
+  "phone": "0835550045",
+  "email": "patient045@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Benjamas Yindee",
+  "date_of_birth": "1974-06-14",
+  "gender": "female",
+  "phone": "0805550046",
+  "email": "patient046@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 4
+ },
+ {
+  "full_name": "Chatchai Kaewkla",
+  "date_of_birth": "2002-07-30",
+  "gender": "male",
+  "phone": "0865550047",
+  "email": "patient047@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 0
+ },
+ {
+  "full_name": "Arisa Bunnag",
+  "date_of_birth": "2002-04-24",
+  "gender": "female",
+  "phone": "0845550048",
+  "email": "patient048@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 4
+ },
+ {
+  "full_name": "Anan Phromma",
+  "date_of_birth": "1991-10-25",
+  "gender": "male",
+  "phone": "0895550049",
+  "email": "patient049@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Kanya Chanthra",
+  "date_of_birth": "1979-09-01",
+  "gender": "female",
+  "phone": "0835550050",
+  "email": "patient050@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 0
+ },
+ {
+  "full_name": "Wichai Limthong",
+  "date_of_birth": "1964-07-18",
+  "gender": "male",
+  "phone": "0845550051",
+  "email": "patient051@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Annual health check",
+  "department_index": 1
+ },
+ {
+  "full_name": "Ekkachai Kaewkla",
+  "date_of_birth": "1947-05-06",
+  "gender": "male",
+  "phone": "0815550052",
+  "email": "patient052@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Wichai Phromma",
+  "date_of_birth": "1960-12-26",
+  "gender": "male",
+  "phone": "0805550053",
+  "email": "patient053@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 3
+ },
+ {
+  "full_name": "Chatchai Saetang",
+  "date_of_birth": "1963-06-12",
+  "gender": "male",
+  "phone": "0825550054",
+  "email": "patient054@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Wichai Limthong",
+  "date_of_birth": "1993-11-24",
+  "gender": "male",
+  "phone": "0895550055",
+  "email": "patient055@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Chatchai Saetang",
+  "date_of_birth": "1956-01-20",
+  "gender": "male",
+  "phone": "0805550056",
+  "email": "patient056@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Anan Saetang",
+  "date_of_birth": "2004-05-25",
+  "gender": "male",
+  "phone": "0865550057",
+  "email": "patient057@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 4
+ },
+ {
+  "full_name": "Malee Kaewkla",
+  "date_of_birth": "1960-03-17",
+  "gender": "female",
+  "phone": "0805550058",
+  "email": "patient058@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Dara Thongdee",
+  "date_of_birth": "1948-02-06",
+  "gender": "female",
+  "phone": "0865550059",
+  "email": "patient059@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Kittisak Chanthra",
+  "date_of_birth": "1951-05-01",
+  "gender": "male",
+  "phone": "0825550060",
+  "email": "patient060@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 1
+ },
+ {
+  "full_name": "Malee Thongdee",
+  "date_of_birth": "1969-12-11",
+  "gender": "female",
+  "phone": "0815550061",
+  "email": "patient061@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 1
+ },
+ {
+  "full_name": "Ekkachai Rungroj",
+  "date_of_birth": "1970-10-26",
+  "gender": "male",
+  "phone": "0895550062",
+  "email": "patient062@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Chalida Nakhon",
+  "date_of_birth": "1990-09-25",
+  "gender": "female",
+  "phone": "0825550063",
+  "email": "patient063@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Niran Kaewkla",
+  "date_of_birth": "1946-04-25",
+  "gender": "male",
+  "phone": "0835550064",
+  "email": "patient064@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 3
+ },
+ {
+  "full_name": "Malee Phromma",
+  "date_of_birth": "1991-04-24",
+  "gender": "female",
+  "phone": "0815550065",
+  "email": "patient065@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 3
+ },
+ {
+  "full_name": "Chatchai Maneerat",
+  "date_of_birth": "2001-02-25",
+  "gender": "male",
+  "phone": "0825550066",
+  "email": "patient066@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Kanya Phromma",
+  "date_of_birth": "1990-06-16",
+  "gender": "female",
+  "phone": "0875550067",
+  "email": "patient067@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 3
+ },
+ {
+  "full_name": "Chatchai Sukjai",
+  "date_of_birth": "2007-12-23",
+  "gender": "male",
+  "phone": "0845550068",
+  "email": "patient068@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Jintana Yindee",
+  "date_of_birth": "1994-12-03",
+  "gender": "female",
+  "phone": "0865550069",
+  "email": "patient069@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 2
+ },
+ {
+  "full_name": "Benjamas Saetang",
+  "date_of_birth": "2005-06-11",
+  "gender": "female",
+  "phone": "0855550070",
+  "email": "patient070@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 3
+ },
+ {
+  "full_name": "Anan Maneerat",
+  "date_of_birth": "2007-08-12",
+  "gender": "male",
+  "phone": "0805550071",
+  "email": "patient071@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 0
+ },
+ {
+  "full_name": "Wichai Suwan",
+  "date_of_birth": "2004-02-24",
+  "gender": "male",
+  "phone": "0875550072",
+  "email": "patient072@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Annual health check",
+  "department_index": 0
+ },
+ {
+  "full_name": "Dara Yindee",
+  "date_of_birth": "1985-11-29",
+  "gender": "female",
+  "phone": "0865550073",
+  "email": "patient073@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Wichai Kaewkla",
+  "date_of_birth": "2007-08-17",
+  "gender": "male",
+  "phone": "0885550074",
+  "email": "patient074@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Niran Sangthong",
+  "date_of_birth": "1991-04-05",
+  "gender": "male",
+  "phone": "0895550075",
+  "email": "patient075@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 1
+ },
+ {
+  "full_name": "Ekkachai Bunnag",
+  "date_of_birth": "2012-03-25",
+  "gender": "male",
+  "phone": "0825550076",
+  "email": "patient076@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Thawat Rungroj",
+  "date_of_birth": "1963-10-10",
+  "gender": "male",
+  "phone": "0805550077",
+  "email": "patient077@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Ploy Suwan",
+  "date_of_birth": "1974-12-18",
+  "gender": "female",
+  "phone": "0845550078",
+  "email": "patient078@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 1
+ },
+ {
+  "full_name": "Arisa Phromma",
+  "date_of_birth": "1975-08-28",
+  "gender": "female",
+  "phone": "0805550079",
+  "email": "patient079@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 4
+ },
+ {
+  "full_name": "Pakorn Saetang",
+  "date_of_birth": "1981-06-21",
+  "gender": "male",
+  "phone": "0845550080",
+  "email": "patient080@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Wichai Nakhon",
+  "date_of_birth": "1953-04-26",
+  "gender": "male",
+  "phone": "0815550081",
+  "email": "patient081@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 0
+ },
+ {
+  "full_name": "Ekkachai Rungroj",
+  "date_of_birth": "1945-08-20",
+  "gender": "male",
+  "phone": "0885550082",
+  "email": "patient082@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 4
+ },
+ {
+  "full_name": "Siriporn Nakhon",
+  "date_of_birth": "1955-05-27",
+  "gender": "female",
+  "phone": "0865550083",
+  "email": "patient083@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 3
+ },
+ {
+  "full_name": "Thawat Sukjai",
+  "date_of_birth": "2001-10-13",
+  "gender": "male",
+  "phone": "0895550084",
+  "email": "patient084@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Kanya Sukjai",
+  "date_of_birth": "1959-12-12",
+  "gender": "female",
+  "phone": "0835550085",
+  "email": "patient085@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 4
+ },
+ {
+  "full_name": "Naree Bunnag",
+  "date_of_birth": "1994-06-13",
+  "gender": "female",
+  "phone": "0875550086",
+  "email": "patient086@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Thawat Jaidee",
+  "date_of_birth": "1961-06-26",
+  "gender": "male",
+  "phone": "0835550087",
+  "email": "patient087@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Diabetes clinic visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Malee Kaewkla",
+  "date_of_birth": "1995-09-03",
+  "gender": "female",
+  "phone": "0805550088",
+  "email": "patient088@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 3
+ },
+ {
+  "full_name": "Prasert Thongdee",
+  "date_of_birth": "2013-11-21",
+  "gender": "male",
+  "phone": "0835550089",
+  "email": "patient089@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 3
+ },
+ {
+  "full_name": "Chalida Suwan",
+  "date_of_birth": "1948-03-12",
+  "gender": "female",
+  "phone": "0805550090",
+  "email": "patient090@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Somsak Nakhon",
+  "date_of_birth": "2001-08-19",
+  "gender": "male",
+  "phone": "0855550091",
+  "email": "patient091@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Follow-up visit",
+  "department_index": 1
+ },
+ {
+  "full_name": "Kanya Chanthra",
+  "date_of_birth": "2006-07-12",
+  "gender": "female",
+  "phone": "0835550092",
+  "email": "patient092@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 2
+ },
+ {
+  "full_name": "Chalida Nakhon",
+  "date_of_birth": "2014-11-12",
+  "gender": "female",
+  "phone": "0855550093",
+  "email": "patient093@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 3
+ },
+ {
+  "full_name": "Benjamas Chanthra",
+  "date_of_birth": "2009-11-03",
+  "gender": "female",
+  "phone": "0855550094",
+  "email": "patient094@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "New patient consultation",
+  "department_index": 3
+ },
+ {
+  "full_name": "Kanya Limthong",
+  "date_of_birth": "1962-02-19",
+  "gender": "female",
+  "phone": "0885550095",
+  "email": "patient095@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Child vaccination",
+  "department_index": 1
+ },
+ {
+  "full_name": "Jintana Nakhon",
+  "date_of_birth": "2009-12-29",
+  "gender": "female",
+  "phone": "0805550096",
+  "email": "patient096@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Kittisak Nakhon",
+  "date_of_birth": "1955-10-10",
+  "gender": "male",
+  "phone": "0865550097",
+  "email": "patient097@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 4
+ },
+ {
+  "full_name": "Thawat Sangthong",
+  "date_of_birth": "1949-10-22",
+  "gender": "male",
+  "phone": "0885550098",
+  "email": "patient098@example.com",
+  "preferred_language": "th",
+  "reason_for_visit": "Requested specialist consultation",
+  "department_index": 0
+ },
+ {
+  "full_name": "Pakorn Bunnag",
+  "date_of_birth": "1952-09-30",
+  "gender": "male",
+  "phone": "0835550099",
+  "email": "patient099@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Skin check appointment",
+  "department_index": 1
+ },
+ {
+  "full_name": "Chalida Suwan",
+  "date_of_birth": "2006-07-20",
+  "gender": "female",
+  "phone": "0865550100",
+  "email": "patient100@example.com",
+  "preferred_language": "en",
+  "reason_for_visit": "Knee clinic visit",
+  "department_index": 3
+ }
+]
