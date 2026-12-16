@@ -1,0 +1,20 @@
+PASS landing page shows real departments
+PASS sign up with consent
+PASS register through chat, asking only for the missing phone
+PASS discover cardiologists and book by chat
+PASS booking shows in the patient portal
+PASS doctor discovery, profile and web booking pages work
+PASS cancel and reschedule from My appointments
+PASS staff log in and see the chat booking immediately
+PASS staff change the appointment status, and it reaches the patient
+PASS staff find the new patient and register one manually
+PASS calendar day, week and month views show real appointments
+PASS staff see doctors and departments read-only
+PASS administrator manages doctors, departments, slots, settings and logs
+PASS the whole workflow runs in Thai
+PASS access rules hold in the browser
+PASS an invalid stored session returns the patient to login
+PASS no sideways scrolling on a phone
+PASS no uncaught browser errors in the run
+
+18 of 18 steps passed
