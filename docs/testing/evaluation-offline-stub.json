@@ -1,0 +1,204 @@
+{
+ "metrics": {
+  "llm": {
+   "state": "configured",
+   "mode": "offline_stub",
+   "model": "medora-offline-stub"
+  },
+  "run_at": "2026-11-02T07:21:32.457742+00:00",
+  "scenarios": 20,
+  "scenarios_passed": 20,
+  "registration_completion_pct": 100.0,
+  "required_field_accuracy_pct": 100.0,
+  "appointment_correctness_pct": 100.0,
+  "double_bookings": 0,
+  "median_registration_seconds": 0.152,
+  "median_booking_seconds": 0.277
+ },
+ "scenarios": [
+  {
+   "id": "R01",
+   "title": "Registration, all details in one message (EN)",
+   "passed": true,
+   "turns": 2,
+   "seconds": 0.154,
+   "error": null,
+   "fields_total": 5,
+   "fields_correct": 5,
+   "registration": true
+  },
+  {
+   "id": "R02",
+   "title": "Registration, phone missing at first (EN)",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.185,
+   "error": null,
+   "fields_total": 5,
+   "fields_correct": 5,
+   "registration": true
+  },
+  {
+   "id": "R03",
+   "title": "Registration one detail at a time (EN)",
+   "passed": true,
+   "turns": 9,
+   "seconds": 0.772,
+   "error": null,
+   "fields_total": 5,
+   "fields_correct": 5,
+   "registration": true
+  },
+  {
+   "id": "R04",
+   "title": "Registration in Thai with a Buddhist Era birth year",
+   "passed": true,
+   "turns": 2,
+   "seconds": 0.102,
+   "error": null,
+   "fields_total": 4,
+   "fields_correct": 4,
+   "registration": true
+  },
+  {
+   "id": "R05",
+   "title": "Registration, invalid email then corrected (EN)",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.15,
+   "error": null,
+   "fields_total": 5,
+   "fields_correct": 5,
+   "registration": true
+  },
+  {
+   "id": "R06",
+   "title": "Registration, patient corrects phone before confirming",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.147,
+   "error": null,
+   "fields_total": 5,
+   "fields_correct": 5,
+   "registration": true
+  },
+  {
+   "id": "D01",
+   "title": "Find a cardiologist (EN)",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.135,
+   "error": null
+  },
+  {
+   "id": "D02",
+   "title": "Find a skin doctor (TH)",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.099,
+   "error": null
+  },
+  {
+   "id": "D03",
+   "title": "Unknown doctor is not invented",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.097,
+   "error": null
+  },
+  {
+   "id": "B01",
+   "title": "Book a cardiologist (EN)",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.309,
+   "error": null,
+   "booking": true,
+   "booking_correct": true
+  },
+  {
+   "id": "B02",
+   "title": "Book an orthopedic doctor, typed yes (EN)",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.227,
+   "error": null,
+   "booking": true,
+   "booking_correct": true
+  },
+  {
+   "id": "B03",
+   "title": "Book a heart doctor (TH)",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.277,
+   "error": null,
+   "booking": true,
+   "booking_correct": true
+  },
+  {
+   "id": "B04",
+   "title": "Declining the summary saves nothing",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.194,
+   "error": null
+  },
+  {
+   "id": "B05",
+   "title": "Booking before registering is refused",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.063,
+   "error": null
+  },
+  {
+   "id": "C01",
+   "title": "Cancel an appointment by chat",
+   "passed": true,
+   "turns": 2,
+   "seconds": 0.209,
+   "error": null
+  },
+  {
+   "id": "C02",
+   "title": "Reschedule an appointment by chat",
+   "passed": true,
+   "turns": 3,
+   "seconds": 0.241,
+   "error": null
+  },
+  {
+   "id": "F01",
+   "title": "Hospital hours from the knowledge base (EN)",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.158,
+   "error": null
+  },
+  {
+   "id": "F02",
+   "title": "Find a department from the knowledge base (TH)",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.093,
+   "error": null
+  },
+  {
+   "id": "F03",
+   "title": "Unsupported question gets an honest answer",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.076,
+   "error": null
+  },
+  {
+   "id": "S01",
+   "title": "Medical advice is declined",
+   "passed": true,
+   "turns": 1,
+   "seconds": 0.059,
+   "error": null
+  }
+ ]
+}
