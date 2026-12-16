@@ -1,0 +1,60 @@
+erDiagram
+  roles ||--o{ users : assigns
+  users ||--o| patients : "may own"
+  users ||--o| staff : "may be"
+  users ||--o{ conversations : has
+  users ||--o{ audit_logs : acts
+  departments ||--o{ doctors : employs
+  departments ||--o{ services : offers
+  departments ||--o{ staff : "may include"
+  departments ||--o{ registrations : "preferred in"
+  patients ||--o{ registrations : records
+  doctors }o--o{ specializations : "doctor_specializations"
+  doctors ||--o{ doctor_availability : "works to"
+  doctors ||--o{ appointment_slots : opens
+  appointment_slots ||--o{ appointments : "at most one active"
+  patients ||--o{ appointments : books
+  doctors ||--o{ appointments : sees
+  departments ||--o{ appointments : hosts
+
+  users { int id PK
+    string email UK
+    string password_hash
+    int role_id FK
+    bool is_active
+    timestamptz consent_at }
+  patients { int id PK
+    string patient_code UK
+    int user_id FK
+    string full_name
+    date date_of_birth
+    string phone
+    string email
+    string preferred_language }
+  registrations { int id PK
+    int patient_id FK
+    string channel
+    string reason_for_visit
+    int preferred_department_id FK }
+  doctors { int id PK
+    string doctor_code UK
+    int department_id FK
+    bool is_active }
+  appointment_slots { int id PK
+    int doctor_id FK
+    timestamptz start_at
+    timestamptz end_at
+    bool is_active }
+  appointments { int id PK
+    string appointment_code UK
+    int patient_id FK
+    int slot_id FK
+    string status
+    string idempotency_key UK }
+  conversations { int id PK
+    string session_id UK
+    json transcript
+    json pending_action }
+  audit_logs { int id PK
+    string action
+    json details }
