@@ -1,0 +1,72 @@
+@import "@fontsource/sarabun/400.css";
+@import "@fontsource/sarabun/500.css";
+@import "@fontsource/sarabun/600.css";
+@import "@fontsource/bai-jamjuree/500.css";
+@import "@fontsource/bai-jamjuree/600.css";
+@import "@fontsource/bai-jamjuree/700.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white text-body font-sans antialiased; font-size: 16px; line-height: 1.6; }
+  h1, h2, h3 { @apply font-display text-ink; line-height: 1.2; }
+  /* Thai needs more vertical room for tone marks. */
+  html[lang="th"] h1, html[lang="th"] h2, html[lang="th"] h3 { line-height: 1.4; }
+  html[lang="th"] body { line-height: 1.75; }
+  :focus-visible { outline: 2px solid #2467A8; outline-offset: 2px; border-radius: 4px; }
+}
+
+@layer components {
+  .card { @apply bg-white rounded-card border border-line shadow-card; }
+  .field { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-ink placeholder:text-quiet; min-height: 42px; }
+  .field:focus { @apply border-blue; outline: 2px solid #E6F1FA; }
+  .field[aria-invalid="true"] { @apply border-danger; }
+  .tnum { font-variant-numeric: tabular-nums; }
+}
+
+/* The appointment slip: Medora's one memorable object, modelled on the paper บัตรนัด from a Thai hospital. */
+.slip { position: relative; display: grid; grid-template-columns: 1fr; background: #fff; border-radius: 14px;
+  border: 1px solid #D5E3EC; box-shadow: 0 1px 2px rgba(18,50,74,.05), 0 10px 26px rgba(18,50,74,.09); overflow: hidden; }
+.slip-stub { background: #0A7A7B; color: #fff; }
+.slip-tear { position: relative; height: 0; border-top: 2px dashed #A9CFCF; margin: 0 16px; }
+.slip-tear::before, .slip-tear::after { content: ""; position: absolute; top: -10px; width: 18px; height: 18px; border-radius: 50%;
+  background: var(--slip-bg, #fff); border: 1px solid #D5E3EC; }
+.slip-tear::before { left: -26px; } .slip-tear::after { right: -26px; }
+
+@keyframes slip-in { from { opacity: 0; transform: translateY(14px) rotate(-1.2deg); } to { opacity: 1; transform: none; } }
+.slip-arrive { animation: slip-in .45s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes bubble-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.hero-step { opacity: 0; animation: bubble-in .35s ease-out forwards; }
+@keyframes pulse-dot { 0%, 80%, 100% { opacity: .3; } 40% { opacity: 1; } }
+.typing span { animation: pulse-dot 1.2s infinite; } .typing span:nth-child(2) { animation-delay: .15s; } .typing span:nth-child(3) { animation-delay: .3s; }
+.chat-page { min-height: 620px; }
+.chat-topbar { border-bottom: 1px solid #D5E3EC; }
+.chat-scroll { scrollbar-color: #A9CFCF transparent; }
+.chat-welcome { background: linear-gradient(135deg, #E0F4F1 0%, #F3F8FB 72%); border: 1px solid #C9E7E2; }
+.chat-flow-step { display: flex; align-items: center; gap: 7px; min-height: 42px; padding: 8px 10px; background: rgba(255,255,255,.78); border: 1px solid rgba(10,122,123,.14); border-radius: 12px; font-size: 13px; color: #35505F; }
+.chat-flow-step span, .booking-step span { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 999px; background: #0A7A7B; color: white; font-size: 11px; font-weight: 700; }
+.chat-flow-step p { line-height: 1.25; }
+.quick-reply { border: 1px solid #D5E3EC; border-radius: 999px; padding: 8px 12px; background: #fff; color: #12324A; font-size: 14px; text-align: left; transition: .15s ease; }
+.quick-reply:hover { border-color: #2467A8; color: #1B5288; background: #E6F1FA; transform: translateY(-1px); }
+.quick-action-grid { display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.quick-action { display: flex; min-height: 42px; align-items: center; gap: 7px; border: 1px solid #D5E3EC; border-radius: 12px; padding: 9px 10px; background: rgba(255,255,255,.84); color: #12324A; font-size: 13px; font-weight: 600; text-align: left; transition: .15s ease; }
+.quick-action:hover { border-color: #0A7A7B; background: #fff; color: #07605F; transform: translateY(-1px); box-shadow: 0 4px 10px rgba(18,50,74,.08); }
+.assistant-avatar, .user-avatar, .doctor-avatar { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 10px; font-family: "Bai Jamjuree", sans-serif; font-size: 13px; font-weight: 700; }
+.assistant-avatar { background: #0A7A7B; color: #fff; }.user-avatar { background: #E6F1FA; color: #2467A8; }.doctor-avatar { width: 42px; height: 42px; border-radius: 50%; background: #E0F4F1; color: #07605F; }
+.guided-panel { overflow: hidden; border: 1px solid #BDE2DD; border-radius: 18px; background: #fff; box-shadow: 0 10px 26px rgba(18,50,74,.08); animation: bubble-in .22s ease-out both; }
+.guided-panel > header { display: flex; align-items: center; gap: 9px; padding: 12px 14px; background: linear-gradient(100deg, #E0F4F1, #F3F8FB); border-bottom: 1px solid #D5E3EC; }.guided-panel header strong { color: #12324A; }.guided-panel header p { margin: 0; color: #566F7E; font-size: 12px; }.guided-panel header button { margin-left: auto; width: 28px; height: 28px; border-radius: 8px; color: #35505F; font-size: 22px; line-height: 1; }.guided-panel header button:hover { background: rgba(255,255,255,.8); }
+.guided-body { padding: 14px; }.guided-copy { margin: 0 0 12px; color: #35505F; font-size: 14px; }.department-grid { display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }.department-card { display: flex; min-height: 78px; gap: 10px; align-items: flex-start; border: 1px solid #D5E3EC; border-radius: 12px; padding: 10px; background: #fff; text-align: left; transition: .15s ease; }.department-card:hover { border-color: #0A7A7B; background: #F6FCFB; transform: translateY(-1px); }.department-card strong, .department-card small, .guided-doctor strong, .guided-doctor small, .guided-doctor em, .guided-doctor-selected strong, .guided-doctor-selected small { display: block; }.department-card strong, .guided-doctor strong, .guided-doctor-selected strong { color: #12324A; font-size: 14px; }.department-card small, .guided-doctor small, .guided-doctor-selected small { margin-top: 2px; color: #566F7E; font-size: 12px; line-height: 1.3; }.department-icon { display: inline-flex; flex: 0 0 auto; padding: 8px; border-radius: 10px; background: #E6F1FA; color: #2467A8; }
+.guided-back { display: inline-flex; align-items: center; gap: 2px; margin: -2px 0 10px; color: #2467A8; font-size: 13px; font-weight: 600; }.guided-back:hover { text-decoration: underline; }.guided-doctors { display: grid; gap: 8px; }.guided-doctor { display: flex; width: 100%; align-items: flex-start; gap: 10px; border: 1px solid #D5E3EC; border-radius: 12px; padding: 10px; background: #fff; text-align: left; transition: .15s ease; }.guided-doctor:hover { border-color: #0A7A7B; background: #F6FCFB; }.guided-doctor em { margin-top: 4px; color: #07605F; font-size: 12px; font-style: normal; }.guided-doctor-selected { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; padding: 9px; border-radius: 12px; background: #F3F8FB; }.guided-date-label { display: block; margin-bottom: 12px; color: #12324A; font-size: 13px; font-weight: 600; }.guided-date-label input { display: block; margin-top: 5px; }.guided-footnote { display: flex; gap: 6px; align-items: flex-start; margin: 12px 0 0; color: #566F7E; font-size: 12px; line-height: 1.35; }.guided-empty { display: flex; min-height: 150px; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 10px; text-align: center; }.guided-empty p { max-width: 560px; margin: 0; color: #35505F; font-size: 14px; }.guided-link { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; border: 1px solid #D5E3EC; border-radius: 8px; padding: 6px 10px; color: #12324A; font-size: 14px; font-weight: 600; }.guided-link:hover { background: #F3F8FB; }.guided-appointments { overflow: hidden; margin: 0; border: 1px solid #D5E3EC; border-radius: 12px; }.guided-appointments li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px; border-bottom: 1px solid #D5E3EC; }.guided-appointments li:last-child { border-bottom: 0; }.guided-appointments strong, .guided-appointments small { display: block; }.guided-appointments strong { color: #12324A; font-size: 13px; }.guided-appointments small { color: #566F7E; font-size: 12px; }.guided-appointments a { color: #2467A8; font-size: 13px; font-weight: 600; }
+.composer-suggestion { flex: 0 0 auto; border-radius: 999px; padding: 1px 8px; color: #2467A8; font-size: 12px; line-height: 20px; white-space: nowrap; }.composer-suggestion:hover { background: #E6F1FA; }
+.chat-composer { margin: 0 auto; width: 100%; max-width: 768px; border-top: 1px solid #D5E3EC; background: #fff; }
+.chat-composer:focus-within { border-color: #0A7A7B; }
+.chat-composer textarea { box-shadow: none; }
+.booking-hero { background: linear-gradient(130deg, #E0F4F1 0%, #E6F1FA 100%); border: 1px solid #C9E7E2; }
+.booking-step { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-radius: 12px; background: rgba(255,255,255,.72); color: #35505F; }
+@media (min-width: 640px) { .quick-action-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .department-grid { grid-template-columns: 1fr; }.chat-flow-step { min-height: 38px; }.quick-action { font-size: 12px; } }
+@media (prefers-reduced-motion: reduce) {
+  .slip-arrive, .hero-step, .typing span { animation: none; opacity: 1; }
+}
